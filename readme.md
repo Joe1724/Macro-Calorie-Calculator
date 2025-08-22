@@ -17,5 +17,5 @@ A simple, responsive **HTML/CSS/JavaScript** tool for calculating daily calorie 
 
 ### 1. Clone the Repository
 ```bash
-[git clone https://github.com/YOUR_USERNAME/Macro-Calorie-Calculator.git](https://github.com/Joe1724/Macro-Calorie-Calculator)
+https://github.com/Joe1724/Macro-Calorie-Calculator
 cd Macro-Calorie-Calculator
