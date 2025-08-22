@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Macro & Calorie Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Macro & Calorie Calculator</h1>
+
+    <label>Body Weight (lbs): <input type="number" id="weight" /></label>
+    <label>Activity Multiplier:
+      <select id="activity">
+        <option value="12">Sedentary (12)</option>
+        <option value="14">Moderate (14)</option>
+        <option value="16">Active (16)</option>
+      </select>
+    </label>
+
+    <label>Goal:
+      <select id="goal">
+        <option value="0">Maintenance</option>
+        <option value="-300">Cutting (-300)</option>
+        <option value="-500">Cutting (-500)</option>
+        <option value="500">Bulking (+500)</option>
+        <option value="800">Bulking (+800)</option>
+      </select>
+    </label>
+
+    <button onclick="calculate()">Calculate</button>
+
+    <div id="results"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
