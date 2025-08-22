@@ -1,4 +1,11 @@
 // script.js
+
+function convertToLbs() {
+  const weightKg = parseFloat(document.getElementById("weightKg").value);
+  if (!isNaN(weightKg)) {
+    document.getElementById("weight").value = (weightKg * 2.20462).toFixed(2);
+  }
+}
 function calculate() {
   const weight = parseFloat(document.getElementById("weight").value);
   const activity = parseFloat(document.getElementById("activity").value);
